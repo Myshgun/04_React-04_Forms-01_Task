@@ -1,0 +1,83 @@
+.auth-form {
+	max-width: 400px;
+	margin: 20px;
+	padding: 30px;
+	background: white;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.auth-form h2 {
+	margin: 0 0 24px 0;
+	font-size: 24px;
+	color: #333;
+	text-align: center;
+}
+
+/* Группа radio кнопок */
+.radio-group {
+	margin-bottom: 20px;
+}
+
+.radio-label {
+	display: block;
+	font-weight: 500;
+	font-size: 14px;
+	color: #333;
+	margin-bottom: 8px;
+}
+
+.radio-options {
+	display: flex;
+	gap: 20px;
+}
+
+.radio-option {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+	font-size: 14px;
+	color: #555;
+}
+
+.radio-option input[type="radio"] {
+	width: 16px;
+	height: 16px;
+	cursor: pointer;
+}
+
+/* Кнопка отправки */
+.auth-button {
+	width: 100%;
+	padding: 12px;
+	background: #228be6;
+	color: white;
+	border: none;
+	border-radius: 8px;
+	font-size: 16px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.2s;
+	margin-top: 10px;
+}
+
+.auth-button:hover {
+	background: #1c6ea9;
+}
+
+.auth-button:active {
+	transform: translateY(1px);
+}
+
+/* Сообщение об ошибке */
+.error-message {
+	color: #fa5252;
+	font-size: 12px;
+	margin: 4px 0 0 0;
+}
+
+.asterisk {
+	color: #fa5252;
+	margin-left: 2px;
+}
